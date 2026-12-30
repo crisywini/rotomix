@@ -10,7 +10,4 @@ import Foundation
 struct DefensiveProfile {
     let multipliers: [PokemonType: Double]
     
-    func defensiveProfile(for: Typing){
-        
-    }
 }

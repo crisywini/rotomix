@@ -10,5 +10,13 @@ import Foundation
 struct TypeChart {
     let multipliers: [PokemonType: [PokemonType: Double]]
     
+    init(multipliers: [PokemonType : [PokemonType : Double]]) {
+        self.multipliers = multipliers
+    }
+    
+    
+    func defensiveProfile(for: Typing){
+        
+    }
     
 }
